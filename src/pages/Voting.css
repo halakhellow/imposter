@@ -1,0 +1,161 @@
+.voting {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.voting.rtl {
+  direction: rtl;
+}
+
+.voting-content {
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+}
+
+.voting-content h1 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.voter-info {
+  margin-bottom: 1.5rem;
+}
+
+.voter-name {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #a78bfa;
+}
+
+.voter-label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+}
+
+.voting-prompt {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.voting-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.vote-option {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.rtl .vote-option {
+  text-align: right;
+}
+
+.vote-option:hover:not(.disabled) {
+  border-color: rgba(167, 139, 250, 0.5);
+  background: rgba(167, 139, 250, 0.1);
+}
+
+.vote-option.selected {
+  border-color: #a78bfa;
+  background: rgba(167, 139, 250, 0.2);
+}
+
+.vote-option.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.option-number {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(167, 139, 250, 0.3);
+  border-radius: 8px;
+  font-weight: 600;
+  color: white;
+}
+
+.option-name {
+  flex: 1;
+  color: white;
+  font-size: 1rem;
+}
+
+.check-mark {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #a78bfa;
+  border-radius: 50%;
+  color: white;
+  font-weight: bold;
+}
+
+.voting-progress {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.voting-progress .progress-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.voting-progress .progress-dot.done {
+  background: #22c55e;
+}
+
+.voting-progress .progress-dot.current {
+  background: #a78bfa;
+  transform: scale(1.2);
+}
+
+.confirm-vote-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 100%);
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.confirm-vote-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(167, 139, 250, 0.4);
+}
+
+.confirm-vote-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
